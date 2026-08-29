@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Internship Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Internship Listings</h1>
+  </header>
+
+  <main>
+    <!-- Filter Section -->
+    <section class="filters" aria-label="Filters">
+      <div class="filter-group">
+        <label for="search-input">Search Title or Company:</label>
+        <input type="text" id="search-input" placeholder="e.g. Software Engineer..." />
+      </div>
+
+      <div class="filter-group">
+        <label for="domain-select">Domain:</label>
+        <select id="domain-select">
+          <option value="all">All Domains</option>
+          <option value="Engineering">Engineering</option>
+          <option value="Design">Design</option>
+          <option value="Marketing">Marketing</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Listings Container -->
+    <section id="listings-container" class="grid-container" aria-live="polite">
+      <!-- Dynamic cards go here -->
+    </section>
+
+    <!-- Empty State Message -->
+    <div id="empty-state" class="hidden">
+      <p>No internships found matching your criteria.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
